@@ -1,0 +1,9 @@
+node_modules/
+.nuxt/
+.output/
+data/
+.env
+cookie.txt
+.DS_Store
+
+.kiku-workers/
